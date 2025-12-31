@@ -9,6 +9,8 @@ const Product = () => {
   const [selectedColor, setSelectedColor] = useState('green');
   const [selectedSize, setSelectedSize] = useState('S');
   
+
+
   const { id } = useParams(); 
   
   const [loading, setLoading] = useState(true);
@@ -37,6 +39,15 @@ const Product = () => {
       setLoading(false);
     }
   };
+
+  const colors = [
+  { name: 'green', hex: '#10b981' },
+  { name: 'blue', hex: '#3b82f6' },
+  { name: 'black', hex: '#000000' },
+  { name: 'red', hex: '#ef4444' }
+];
+
+const sizes = ['S', 'M', 'L', 'XL', 'XXL'];
 
   useEffect(() => {
     if (id) {

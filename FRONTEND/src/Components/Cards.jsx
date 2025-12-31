@@ -60,18 +60,19 @@ const Cards = () => {
         </div>
       ) : (
         <div className="container mx-auto p-4">
-          <div className="flex justify-around text-center my-3 mb-[5vh] py-3 text-gray-800 bg-amber-400">
-            <h1 className="text-4xl font-extrabold text-center">
+
+          <div className ="flex flex-col align-middle md:justify-around text-center my-3 mb-[5vh] py-3 text-gray-800 bg-amber-400 md:flex-row " >
+            <h1 className="text-[3vw] font-bold text-center">
               Discover Our Products
             </h1>
-            <div className="flex items-center space-x-4">
+            <div className="flex justify-center items-center space-x-4 ">
               <input
                 onChange={(e) => setSearchQuery(e.target.value)}
                 type="text"
                 placeholder="Search..."
-                className="p-2 rounded-md bg-gray-700 text-white placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-indigo-500"
+                className="p-1 max-md:w-[50vw] md:w-[30vw] rounded-md bg-gray-700 px-2 text-white placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-indigo-500"
               />
-              <button className="bg-amber-600 hover:bg-amber-700 text-white px-4 py-2 rounded-md">
+              <button className="bg-amber-600 hover:bg-amber-700 text-white px-4 py-1 rounded-md">
                 search
               </button>
             </div>
